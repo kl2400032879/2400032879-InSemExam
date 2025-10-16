@@ -1,0 +1,54 @@
+* {
+  margin: 20;
+  padding: 20;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color:black;
+  background-color:white;
+}
+
+/* Header */
+header {
+  background-color:pink;
+  color: black;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.about {
+  padding: 2rem;
+  text-align: center;
+}
+.projects {
+  padding: 2rem;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.project {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+  .about, .projects {
+    padding: 1rem;
+  }
+}
